@@ -41,7 +41,7 @@ def parse_number(text: str) -> float:
 
 
 def main() -> None:
-    print("Simple calculator. Type 'q' to quit.")
+    print("Welcome to Zeina's calculator!")
     while True:
         expr = input("Enter calculation (e.g. 3 + 4): ").strip()
         if expr.lower() == "q":
